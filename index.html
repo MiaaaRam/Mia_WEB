@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mia's website</title>
+    <link rel="icon" type="image/png" href="statics/50xx50pxLOGO-NoFondo.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <canvas id="ascii-bg"></canvas>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">
+                <img src="statics/50xx50pxLOGO-NoFondo.png" alt="Logo Mia">
+                <span>Mia's website</span>
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">¿who am I?</a></li>
+                    <li><a href="#nosotros">My projects</a></li>
+                    <li><a href="#cv">My CV</a></li>
+                    <li><a href="#recursos">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="presentacion">
+            <pre class="presentacion-ascii" aria-hidden="true">
+   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⡞⡟⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡏⣼⢁⡷⣄⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⠖⣒⠖⣒⡭⣿⣷⣶⣄⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⡾⡇⠀⢟⠀⠈⠙⢦⡀⡀⠀⠀⢀⡴⠉⣠⠞⢥⡾⣫⣿⠿⠋⠉⢻⡄⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢸⣇⢷⠀⠘⡄⠀⠀⠀⠙⢿⡀⠀⣾⠂⡰⢁⡾⡷⢁⢿⡃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣟⡄⢣⡀⠹⡄⠀⠀⠀⠀⠙⣴⡇⢰⠃⣾⠳⠁⡸⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡄⠀⠱⡄⠘⡄⢰⣦⡀⠀⠘⡇⢸⢰⡏⠃⢠⠃⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⣄⢰⣾⣦⠈⢆⢻⣡⢸⣆⢹⢸⢸⡇⠀⡌⠀⣰⠁⢀⣠⠤⠤⠠⢤⣄⠀⠀⠀⠀
+⠀⠀⠀⢀⡤⠖⠒⠒⠋⠉⠑⠚⠷⣍⠻⣷⣶⡧⣧⠉⣏⠈⡏⢺⣧⣠⡃⢠⣣⡶⡫⢖⣨⣤⣤⣤⣼⣷⡤⡀⠀
+⠀⢀⡴⣋⠤⠀⠀⠀⠀⠂⠤⠜⣿⠷⢽⣮⣿⣽⣝⢧⡸⡄⢳⢸⣿⣸⢁⣿⣿⣿⠾⢋⠭⣲⣶⣶⣟⣽⣿⣿⡆
+⠀⣾⣾⣷⠾⠿⠶⠶⠶⠆⣴⣤⢰⣿⣤⣌⡛⠿⣿⣿⣷⣳⣾⣆⡿⡏⣼⣿⡿⢡⡞⣡⠞⠁⠀⠀⠀⠀⠈⣿⡧
+⢀⣿⠋⠀⠀⠀⠀⠀⠀⠐⠂⠤⠭⢅⣛⡙⡛⢷⣺⣿⣾⣿⣽⣿⣹⣿⡋⠈⠙⢷⠚⠁⠀⠀⠀⠀⠀⢠⣴⠿⠩
+⢸⡾⠋⠙⠲⢦⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠠⠠⣿⣿⣿⣿⣿⣿⢗⡢⣍⠂⡈⢇⠀⠀⠀⠀⠀⠀⠁⠀⠀⡈
+⠀⠀⠀⠀⠀⠀⠉⠙⠒⠲⢤⣤⣤⢤⣤⣴⡶⣾⣿⣿⠿⢻⠟⣿⡄⠀⠙⢮⢣⡘⡜⡆⠀⠀⠀⠀⠀⠀⠀⠀⠁
+⠀⠀⠀⠀⠀⡤⠖⠚⣩⠟⣩⣔⠟⣋⢝⡲⠝⠛⢩⣿⡀⠈⢆⠑⠙⣦⡀⠀⠳⣳⢰⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⡼⢋⢾⢟⡥⡪⠖⠁⣀⣀⣬⡴⣟⡙⠒⠂⠥⢤⣈⣑⡠⡈⢿⣾⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⣧⡳⢡⣮⠎⢠⠖⠋⠉⠉⠁⠀⠀⠈⠓⢤⠀⠀⠙⣿⣯⡿⣯⣷⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⡟⡇⢷⢃⢆⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠹⣇⠘⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢻⣧⣽⢸⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⣼⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠙⠿⣏⢿⣄⣀⣀⣀⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠓⠿⠿⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+            </pre>
+            <h1>⊹ . ݁ ⟡ ݁ ¿Who am I? ⊹ . ݁ ⟡ ݁</h1>
+            <div class="presentacion-grid">
+                <div class="presentacion-foto">
+                    <div class="foto-wrapper">
+                        <span class="fresita fresita-top-left">🍓</span>
+                        <img src="/statics/pfp.jpg" alt="Mia Ramirez">
+                        <span class="fresita fresita-bottom-right">🍓</span>
+                    </div>
+                </div>
+                <div class="presentacion-texto">
+                    <p>&gt; Hi! I'm Mia Ramirez, a Computer Science student with a passion for technology and a curiosity for just about everything. I enjoy exploring different areas of computing, from software development and web technologies to data science and cybersecurity. I'm particularly interested in understanding how things work, learning new tools, and turning ideas into practical solutions.</p>
+                    <p>&gt; Currently, I'm expanding my knowledge through competitive programming, electronics, and hands-on projects. I'm also involved in STEM outreach as a volunteer at Impulso STEAM, where I get to connect technology with education. Beyond programming, I'm passionate about literature, languages, and discovering new perspectives. I'm always eager to learn, experiment, and take on new challenges.</p>
+                    <p class="terminal-blink">&gt; status: online_</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section">
+        <h2>⊹ My projects ⊹</h2>
+        <div class="about-cards">
+            <div class="about-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</div>
+                <img src="/statics/1.png" alt="Project 1" class="project-img">
+                <h3>Volunteer at Impulso Steam</h3>
+                <p>July 2026 - Present</p>
+            </div>
+
+            <div class="about-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</div>
+                <img src="/statics/2.png" alt="Project 2" class="project-img">
+                <h3>Member of the UAM-I's Advanced Programming club</h3>
+                <p>March 2026 - Present</p>
+            </div>
+
+            <div class="about-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</div>
+                <img src="/statics/3.png" alt="Project 3" class="project-img">
+                <h3>HPC and Parallel visualization Laboratory Student (UAM-I)</h3>
+                <p>May 2026 - Present </p>
+            </div>
+
+            <div class="about-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</div>
+                <img src="statics/4.png" alt="Project 4" class="project-img">
+                <h3>Tecnolochicas: Data science</h3>
+                <p>2025</p>
+            </div>
+
+            <div class="about-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</div>
+                <img src="/statics/5.png" alt="Project 5" class="project-img">
+                <h3>Beginner level in Electronics</h3>
+                <p>Late 2026</p>
+            </div>
+
+            <div class="about-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</div>
+                <img src="/statics/6.png" alt="Project 6" class="project-img">
+                <h3>Academic Intership at ICAyCC (UNAM)</h3>
+                <p>2023</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cv" class="section">
+        <h2>⊹ My CV ⊹</h2>
+        <div class="cv-cards">
+            <div class="cv-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ [ ES ] ݁ . ⊹ ₊ ݁.</div>
+                <h3>CV - Español </h3>
+                <p>Consulta mi curriculum directamente en tu navegador o descarga el PDF.</p>
+                <div class="cv-actions">
+                    <a href="statics/cv_es.pdf" target="_blank" rel="noopener noreferrer" class="btn-y2k">Open in browser</a>
+                    <a href="statics/cv_es.pdf" download class="btn-y2k btn-alt">Download PDF</a>
+                </div>
+            </div>
+
+            <div class="cv-card">
+                <div class="card-icon">. ݁₊ ⊹ . ݁ [ EN ] ݁ . ⊹ ₊ ݁.</div>
+                <h3>CV - English </h3>
+                <p>View my resume in English directly in your browser or download the PDF file.</p>
+                <div class="cv-actions">
+                    <a href="statics/cv_en.pdf" target="_blank" rel="noopener noreferrer" class="btn-y2k">Open in browser</a>
+                    <a href="statics/cv_en.pdf" download class="btn-y2k btn-alt">Download PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recursos" class="section">
+        <h2>⊹ Contact ⊹</h2>
+        <div class="contact-terminal">
+            <div class="terminal-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="terminal-title">mia@steam:~/contact</span>
+            </div>
+            <div class="contact-body">
+                <p class="contact-prompt">&gt; cat ./mia/directContact</p>
+                <div class="contact-grid">
+                    <a class="contact-item">
+                        <span class="contact-icon">[ @ ]</span>
+                        <span>miaramirezrojas.10@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/MiaaaRam" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <span class="contact-icon">[ &lt;/&gt; ]</span>
+                        <span>GitHub:@MiaaaRam</span>
+                    </a>
+                    <a href="https://linkedin.com/in/mia-ramirez-rojas-a54b29442?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <span class="contact-icon">[ in ]</span>
+                        <span>LinkedIn: Mia Ramirez Rojas</span>
+                    </a>
+                    <div class="contact-item contact-location">
+                        <span class="contact-icon">📍</span>
+                        <span>CDMX, Mexico</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <pre class="footer-ascii">
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣄⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⢺⣤⣤⢤⣤⡄
+⠀⢀⣶⠞⠛⠙⢷⡄⠀⢀⣶⡄⠀⠀⣠⡾⠃⠀⠀⠀⠀⣠⠟⠀
+⠀⣿⠃⣠⠤⡄⠀⣿⡆⢸⣿⣿⠀⠘⠷⣤⡄⠀⠀⠀⠀⢳⡀⠀
+⢸⣿⠀⠓⠂⣿⠀⣿⡇⠀⣿⡏⠀⠀⠀⠸⡇⢀⡾⠷⣤⣀⢹⡄
+⠀⠙⠷⠖⠛⠁⢀⠟⠀⢠⠟⢀⣾⣷⠀⠀⢿⠋⠀⠀⠀⠈⠙⠋
+⠀⠀⠀⠀⠀⠀⠀⢀⣠⣤⡴⠿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+            </pre>
+            <p>made with ❤ by Mia Ramirez</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
